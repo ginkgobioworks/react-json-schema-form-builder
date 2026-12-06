@@ -17,22 +17,22 @@
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@ginkgo-bioworks/react-json-schema-form-builder": "file:..",
-    "@mui/icons-material": "^9.4.0",
+    "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.4.0",
-    "@rjsf/core": "^6.11.0",
-    "@rjsf/mui": "^6.11.0",
-    "@rjsf/validator-ajv8": "^6.11.0",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3"
+    "@rjsf/core": "^6.11.1",
+    "@rjsf/mui": "^6.11.1",
+    "@rjsf/validator-ajv8": "^6.11.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^19.2.7",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.1.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^10.16.0",
-    "prettier": "^3.7.4",
-    "rimraf": "^6.1.2",
+    "prettier": "^3.10.2",
+    "rimraf": "^6.1.4",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.1"
   }
 }
